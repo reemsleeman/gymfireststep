@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The first step</title>
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+
+<body>
+   <!-- header section-->
+   <header>
+        <a href="#home" class="logo">The first <span style="color: #CCCCCC">step</span></a>
+        <div class='bx bx-menu' id="menu-icon"></div> 
+        <ul class="navbar">
+            <li><a href="#home">Home</a></li>
+            
+             <li><a href="#success">Success</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#coaches">Coaches</a></li>
+            <li><a href="#pricing_plan">Pricing</a></li>
+            <li><a href="#Q&A">Q&A</a></li>
+            <li><a href="#reviwe">Reviews</a></li>
+        </ul>
+        <div class="top-btn">
+            <a href=join.html class="nav-btn">Join Us</a>
+        </div>
+    </header>
+
+   <!-- home section-->
+   <section class="home" id="home">
+        <div class="home-content">
+            <h1>Strength and fitness</h1>
+            <h3><span class="multiple">Bodybuilding</span></h3>
+            <p>Regular exercise at the gym improves health</p>
+            <p>Your Body Your future</p>
+            <a href=join.html class="btn">Join Us</a>
+        </div>
+        <div class="video-c">
+            <video src="imagegym/htmlvido.mp4" autoplay loop muted playsinline></video>
+            <h3>Healthy is wealth</h3>
+        </div>
+    </section>
+
+
+   <!-- Statistics Section -->
+<section class="success" id="success">
+    <div class="stats-overlay">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our <span>Achievements</span></h2>
+                <p class="section-subtitle">Numbers that prove our excellence and dedication</p>
+            </div>
+            
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 class="stat-number" data-count="1500">0</h3>
+                    <p class="stat-label">Happy Members</p>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-dumbbell"></i>
+                    </div>
+                    <h3 class="stat-number" data-count="50">0</h3>
+                    <p class="stat-label">Training Programs</p>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <h3 class="stat-number" data-count="25">0</h3>
+                    <p class="stat-label">Certified Coaches</p>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <h3 class="stat-number" data-count="100">0</h3>
+                    <p class="stat-label">Monthly Classes</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+  
+  
+  
+  
+  
+  <!-- Modal للصور -->
+    <!-- Modal للصور -->
+    <div id="imageModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-body">
+                <img id="modalImage" src="" alt="">
+                <div class="modal-info">
+                    <h2 id="modalTitle"></h2>
+                    <div id="modalBenefits"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- services section-->
+    <section class="services" id="services">
+        <h2 class="heading">Our <span>Services</span></h2>
+        <p style="font-size: 2.3rem; text-align: center; color: #CCCCCC;">
+            Click on the image<span style="color: #FFD700;"> to learn more</span>
+        </p>
+        <div class="services-content">
+            <div class="row">
+                <div>
+                    <img src="imagegym/hdbackdam.jpg" class="imag-box" alt="Physical Fitness"
+                         data-title="Physical Fitness"
+                         data-benefits='[
+                             "Improve cardiovascular health",
+                             "Increase muscle strength and endurance",
+                             "Improve flexibility and balance",
+                             "Reduce risk of chronic diseases",
+                             "Improve mood and sleep",
+                             "Increase energy levels"
+                         ]'>
+                    <h4>Physical Fitness</h4>
+                </div>
+                <div>
+                    <img src="imagegym/boxing3.jpg" class="imag-box" alt="Boxing"
+                         data-title="Boxing"
+                         data-benefits='[
+                             "Improve cardiorespiratory fitness",
+                             "Increase speed and coordination",
+                             "Develop explosive power",
+                             "Relieve stress and pressure",
+                             "Improve self-confidence",
+                             "Burn high calories"
+                         ]'>
+                    <h4>Boxing</h4>
+                </div>
+                <div>
+                    <img src="imagegym/yoga2.jpg" class="imag-box" alt="Yoga"
+                         data-title="Yoga"
+                         data-benefits='[
+                             "Improve flexibility and balance",
+                             "Reduce stress and anxiety",
+                             "Improve breathing and relaxation",
+                             "Strengthen core muscles",
+                             "Improve mental focus",
+                             "Enhance overall health"
+                         ]'>
+                    <h4>Yoga</h4>
+                </div>
+                <div>
+                    <img src="imagegym/gym2.jpg" class="imag-box" alt="Weight Lifting"
+                         data-title="Weight Lifting"
+                         data-benefits='[
+                             "Increase muscle mass",
+                             "Strengthen bones and joints",
+                             "Improve metabolism",
+                             "Increase overall strength",
+                             "Improve body shape",
+                             "Boost self-confidence"
+                         ]'>
+                    <h4>Weight Lifting</h4>
+                </div>
+                <div>
+                    <img src="imagegym/trx.jpg" class="imag-box" alt="TRX"
+                         data-title="TRX Training"
+                         data-benefits='[
+                             "Improve core strength",
+                             "Increase balance and stability",
+                             "Improve flexibility",
+                             "Full body workout",
+                             "Suitable for all levels",
+                             "Can be done anywhere"
+                         ]'>
+                    <h4>TRX</h4>
+                </div>
+                <div>
+                    <img src="imagegym/swimming1.jpg" class="imag-box" alt="Swimming"
+                         data-title="Swimming"
+                         data-benefits='[
+                             "Full body workout",
+                             "Improve heart and lung health",
+                             "Strengthen muscles without joint stress",
+                             "Improve flexibility",
+                             "Burn high calories",
+                             "Beneficial for all ages"
+                         ]'>
+                    <h4>Swimming</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- about us section-->
+    <section class="about" id="about">
+        <div class="about-img">
+            <img src="imagegym/cardio.jpg" class="imag-box" alt="">
+        </div>
+        <div class="about-content">
+            <h2 class="heading">Why<span style="color:#CCCCCC;"> Choose</span> Us?</h2>
+            <p>Join us to achieve your health and fitness goals in a motivating environment supported by professional trainers.</p>
+            <p>We offer personalized training programs tailored to your fitness level. In our club, you will find modern equipment and a fun atmosphere that makes working out an enjoyable and beneficial experience.</p>
+            <p>Register now and enjoy the support of our coaching team and services that ensure your sustainable success in health.</p>
+            <p>"A healthy mind in a healthy body"</p>
+            <a href="#" class="btn">Book Free Class</a>
+        </div>
+    </section>
+
+    <!-- coaches section-->
+    <section class="coaches" id="coaches">
+        <h2 class="heading">Meet Our <span>Professional Coaches</span></h2>
+        <p class="section-subtitle">Certified trainers with years of experience to guide your fitness journey</p>
+        
+        <div class="coaches-container">
+            <div class="coach-card">
+                <div class="coach-img">
+                    <img src="imagegym/coach1.jpg" alt="Coach John">
+                    <div class="coach-social">
+                        <a href="#"><i class='bx bxl-instagram'></i></a>
+                        <a href="#"><i class='bx bxl-linkedin'></i></a>
+                    </div>
+                </div>
+                <div class="coach-info">
+                    <h3>John Smith</h3>
+                    <p class="specialization">Strength & Conditioning Coach</p>
+                    <p class="experience">10+ years experience</p>
+                    <ul class="certifications">
+                        <li><i class='bx bx-check'></i> NASM Certified</li>
+                        <li><i class='bx bx-check'></i> CrossFit Level 2</li>
+                        <li><i class='bx bx-check'></i> Nutrition Specialist</li>
+                    </ul>
+                    <p class="bio">Specializes in weight loss and muscle building programs with proven results.</p>
+                </div>
+            </div>
+
+            <div class="coach-card">
+                <div class="coach-img">
+                    <img src="imagegym/coach2.png" alt="Coach Sarah">
+                    <div class="coach-social">
+                        <a href="#"><i class='bx bxl-instagram'></i></a>
+                        <a href="#"><i class='bx bxl-linkedin'></i></a>
+                    </div>
+                </div>
+                <div class="coach-info">
+                    <h3>Sarah Johnson</h3>
+                    <p class="specialization">Yoga & Pilates Instructor</p>
+                    <p class="experience">8+ years experience</p>
+                    <ul class="certifications">
+                        <li><i class='bx bx-check'></i> RYT 500 Certified</li>
+                        <li><i class='bx bx-check'></i> Pilates Instructor</li>
+                        <li><i class='bx bx-check'></i> Meditation Coach</li>
+                    </ul>
+                    <p class="bio">Expert in mind-body connection and holistic wellness approaches.</p>
+                </div>
+            </div>
+
+            <div class="coach-card">
+                <div class="coach-img">
+                    <img src="imagegym/coach3.png" alt="Coach Mike">
+                    <div class="coach-social">
+                        <a href="#"><i class='bx bxl-instagram'></i></a>
+                        <a href="#"><i class='bx bxl-linkedin'></i></a>
+                    </div>
+                </div>
+                <div class="coach-info">
+                    <h3>Mike Rodriguez</h3>
+                    <p class="specialization">Boxing & MMA Trainer</p>
+                    <p class="experience">12+ years experience</p>
+                    <ul class="certifications">
+                        <li><i class='bx bx-check'></i> Professional Boxing Coach</li>
+                        <li><i class='bx bx-check'></i> MMA Conditioning Specialist</li>
+                        <li><i class='bx bx-check'></i> Sports Nutritionist</li>
+                    </ul>
+                    <p class="bio">Former professional fighter specializing in combat sports training.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="book-session-section">
+            <h3>Book a Personal Training Session</h3>
+            <form class="booking-form">
+                <select name="coach" required>
+                    <option value="">Select Coach</option>
+                    <option value="john">John Smith</option>
+                    <option value="sarah">Sarah Johnson</option>
+                    <option value="mike">Mike Rodriguez</option>
+                </select>
+                <input type="date" name="date" required>
+                <input type="time" name="time" required>
+                <button type="submit" class="btn">Book Now</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- pricing section-->
+    <section class="pricing_plan" id="pricing_plan">
+        <h2 class="heading">Our<span> Plans</span></h2>
+        <div class="plans-content">
+            <div class="box">
+                <h3>BASIC</h3>
+                <h2><span>$100/Month</span></h2>
+                <ul>
+                    <li>Smart Workout Plan</li>
+                    <li>At Home Workout</li>
+                </ul>
+                <a href=join.html>
+                    Join Now
+                    <i class='bx bx-arrow-right'></i> 
+                </a>
+            </div>
+            <div class="box">
+                <h3>PRO</h3>
+                <h2><span>$150/Month</span></h2>
+                <ul>
+                    <li>Smart GYM</li>
+                    <li>At Home Workout</li>
+                </ul>
+                <a href=join.html>
+                    Join Now
+                    <i class='bx bx-arrow-right'></i> 
+                </a>
+            </div>
+            <div class="box">
+                <h3>PREMIUM</h3>
+                <h2><span>$300/Month</span></h2>
+                <ul>
+                    <li>Private Class</li>
+                    <li>Smart Workout Plan</li>
+                    <li>Pro Gym</li>
+                    <li>Personal Training</li>
+                    <li>At Home Workout</li>
+                </ul>
+                <a href=join.html>
+                    Join Now
+                    <i class='bx bx-arrow-right'></i> 
+                </a>
+            </div>
+        </div>
+    </section>
+
+ <!-- FAQ Section -->
+<section class="Q&A" id="Q&A">
+    <div class="section-header">
+        <h2 class="heading">Frequently <span>Asked Questions</span></h2>
+        <p class="section-subtitle" style="text-align: center; font-size: 2.3rem;">Find answers to common questions about our gym and services</p>
+    </div>
+    
+    <div class="faq-container">
+        <div class="faq-item">
+            <div class="faq-question">
+                <h3>What should I bring to my first session?</h3>
+                <i class='bx bx-plus'></i>
+            </div>
+            <div class="faq-answer">
+                <p>Bring comfortable workout clothes, a towel, water bottle, and positive energy! We provide all necessary equipment.</p>
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <div class="faq-question">
+                <h3>Do you offer nutrition guidance?</h3>
+                <i class='bx bx-plus'></i>
+            </div>
+            <div class="faq-answer">
+                <p>Yes, all our premium members receive personalized nutrition plans. Basic members can access general nutrition workshops monthly.</p>
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <div class="faq-question">
+                <h3>What are your operating hours?</h3>
+                <i class='bx bx-plus'></i>
+            </div>
+            <div class="faq-answer">
+                <p>We're open 24/7 for our premium members and from 6 AM to 12 AM for basic members. Holiday hours may vary.</p>
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <div class="faq-question">
+                <h3>Is there parking available?</h3>
+                <i class='bx bx-plus'></i>
+            </div>
+            <div class="faq-answer">
+                <p>Yes, we have a spacious parking lot with dedicated spots for members. Valet parking is available during peak hours.</p>
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <div class="faq-question">
+                <h3>Can I freeze my membership?</h3>
+                <i class='bx bx-plus'></i>
+            </div>
+            <div class="faq-answer">
+                <p>Yes, you can freeze your membership for up to 3 months per year. Medical freezes have extended duration.</p>
+            </div>
+        </div>
+    </div>
+</section>
+    <!-- review section-->
+    <section class="reviwe" id="reviwe">
+        <h2 class="heading">Client<span> Reviews</span></h2>
+        <div class="wrapper">
+            <div class="reviwe-item">
+                <img src="imagegym/mh.jpg" alt="">
+                <h2>Mohammed Al Hussain</h2>
+                <div class="reating">
+                    <i class='bx bxs-star'></i> 
+                    <i class='bx bxs-star'></i> 
+                    <i class='bx bxs-star'></i> 
+                    <i class='bx bxs-star'></i> 
+                    <i class='bx bxs-star'></i> 
+                </div>
+                <p>Training at the sports club provides me with a motivating environment to maintain my health and enjoy a variety of fitness programs with professional trainers who care about my progress.</p>
+            </div>
+            <div class="reviwe-item">
+                <img src="imagegym/rem.jpg.jpg" alt="">
+                <h2>Alaa Fitness</h2>
+                <div class="reating">
+                    <i class='bx bxs-star'></i> 
+                    <i class='bx bxs-star'></i> 
+                    <i class='bx bxs-star'></i> 
+                    <i class='bx bxs-star'></i>
+                    <i class='bx bxs-star'></i> 
+                </div>
+                <p>My favorite place! The trainers are amazing and the facilities are top-notch.</p>
+            </div>
+            <div class="reviwe-item">
+                <img src="imagegym/user.jpg.jpg" alt="">
+                <h2>Nour Nasser</h2>
+                <div class="reating">
+                    <i class='bx bxs-star'></i> 
+                    <i class='bx bxs-star'></i> 
+                    <i class='bx bxs-star'></i> 
+                    <i class='bx bxs-star'></i> 
+                    <i class='bx bxs-star'></i> 
+                </div>
+                <p>The club offers me excellent opportunities to exercise with high quality in an encouraging atmosphere and a professional staff.</p>
+            </div>
+        </div>
+    </section>
+
+    <!--footer section-->
+    <footer class="footer">
+        <div class="socail">
+            <a href="#"><i class='bx bxl-facebook'></i></a>
+            <a href="#"><i class='bx bxl-instagram'></i></a>
+            <a href="#"><i class='bx bxl-linkedin'></i></a>
+        </div>
+        <p class="copyright">
+            &copy;The firest step 2025 - All Rights Reserved
+        </p>
+    </footer>
+
+    <!-- Floating CTA Button -->
+    <div class="floating-cta">
+        <a href="#" class="floating-btn">
+            <i class='bx bx-phone'></i>
+            <span>Book Free Trial</span>
+        </a>
+    </div>
+
+    <script>
+        gsap.registerPlugin(ScrollTrigger);
+        
+        // Animation for review items
+        gsap.from(".reviwe-item", {
+            scrollTrigger: {
+                trigger: ".reviwe",
+                start: "top 80%",
+                toggleActions: "play none none none",
+            },
+            y: 50,
+            opacity: 0,
+            duration: 1,
+            stagger: 0.3,
+            ease: "power3.out",
+        });
+
+        // Animation for coach cards
+        gsap.from(".coach-card", {
+            scrollTrigger: {
+                trigger: ".coaches",
+                start: "top 80%",
+                toggleActions: "play none none none",
+            },
+            y: 50,
+            opacity: 0,
+            duration: 1,
+            stagger: 0.2,
+            ease: "power3.out",
+        });
+
+        // Animation for stats
+        gsap.from(".stat-item", {
+            scrollTrigger: {
+                trigger: ".stats",
+                start: "top 80%",
+                toggleActions: "play none none none",
+            },
+            y: 50,
+            opacity: 0,
+            duration: 1,
+            stagger: 0.2,
+            ease: "power3.out",
+        });
+        
+        // Star animation
+        const stars = document.querySelectorAll(".reating i");
+        gsap.to(stars, {
+            duration: 1.5,
+            repeat: -1,
+            yoyo: true,
+            ease: "power1.inOut",
+            stagger: 0.2,
+            color: "#FFD700", 
+            boxShadow: "0 0 10px #FFD700",
+        });
+
+        // Animated counters
+        function animateCounter(element) {
+            const target = parseInt(element.getAttribute('data-count'));
+            const increment = target / 100;
+            let current = 0;
+            
+            const timer = setInterval(() => {
+                current += increment;
+                if (current >= target) {
+                    element.textContent = target + '+';
+                    clearInterval(timer);
+                } else {
+                    element.textContent = Math.floor(current);
+                }
+            }, 20);
+        }
+
+        // Start counters when in view
+        const counters = document.querySelectorAll('.stat-number');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    animateCounter(entry.target);
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.5 });
+
+        counters.forEach(counter => observer.observe(counter));
+
+        // FAQ functionality
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const item = question.parentElement;
+                item.classList.toggle('active');
+            });
+        });
+
+        // Modal functionality
+        const modal = document.getElementById('imageModal');
+        const modalImg = document.getElementById('modalImage');
+        const modalTitle = document.getElementById('modalTitle');
+        const modalBenefits = document.getElementById('modalBenefits');
+        const closeModal = document.querySelector('.close-modal');
+
+        document.querySelectorAll('.imag-box').forEach(img => {
+            img.addEventListener('click', function() {
+                modalImg.src = this.src;
+                modalTitle.textContent = this.getAttribute('data-title');
+                
+                const benefits = JSON.parse(this.getAttribute('data-benefits'));
+                modalBenefits.innerHTML = '';
+                benefits.forEach(benefit => {
+                    const p = document.createElement('p');
+                    p.className = 'benefit-item';
+                    p.textContent = benefit;
+                    modalBenefits.appendChild(p);
+                });
+                
+                modal.style.display = 'block';
+            });
+        });
+
+        closeModal.addEventListener('click', () => {
+            modal.style.display = 'none';
+        });
+
+        window.addEventListener('click', (e) => {
+            if (e.target === modal) {
+                modal.style.display = 'none';
+            }
+        });
+
+        // Typed.js for multiple text
+        var typed = new Typed('.multiple', {
+            strings: ['Bodybuilding', 'Fitness', 'Health', 'Wellness'],
+            typeSpeed: 100,
+            backSpeed: 100,
+            backDelay: 1000,
+            loop: true
+        });
+    </script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script src="main.js"></script>
+
+
+
+
+
+
+
+<script>
+// Animated Counter Functionality
+document.addEventListener('DOMContentLoaded', function() {
+    const statNumbers = document.querySelectorAll('.stat-number');
+    let animated = false;
+    
+    // Function to check if element is in viewport
+    function isElementInViewport(el) {
+        const rect = el.getBoundingClientRect();
+        return (
+            rect.top <= (window.innerHeight || document.documentElement.clientHeight) * 0.85 &&
+            rect.bottom >= 0 &&
+            rect.left <= (window.innerWidth || document.documentElement.clientWidth) &&
+            rect.right >= 0
+        );
+    }
+    
+    // Function to animate counter
+    function animateCounter(element, start, end, duration) {
+        let startTimestamp = null;
+        const step = (timestamp) => {
+            if (!startTimestamp) startTimestamp = timestamp;
+            const progress = Math.min((timestamp - startTimestamp) / duration, 1);
+            const currentValue = Math.floor(progress * (end - start) + start);
+            element.textContent = currentValue;
+            
+            if (progress < 1) {
+                window.requestAnimationFrame(step);
+            } else {
+                element.textContent = end;
+            }
+        };
+        window.requestAnimationFrame(step);
+    }
+    
+    // Function to animate all counters
+    function animateCounters() {
+        if (animated) return;
+        
+        statNumbers.forEach(stat => {
+            if (isElementInViewport(stat) && !stat.classList.contains('animated')) {
+                const target = parseInt(stat.getAttribute('data-count'));
+                const duration = 2000; // 2 seconds
+                
+                // Add animation class
+                stat.classList.add('animated');
+                
+                // Start counting animation
+                animateCounter(stat, 0, target, duration);
+            }
+        });
+        
+        // Check if all counters have been animated
+        const allAnimated = Array.from(statNumbers).every(stat => 
+            stat.classList.contains('animated')
+        );
+        if (allAnimated) {
+            animated = true;
+        }
+    }
+    
+    // Initial check on page load
+    animateCounters();
+    
+    // Check on scroll
+    window.addEventListener('scroll', animateCounters);
+    
+    // Optional: Reset animation when section comes into view again
+    const statsSection = document.getElementById('stats');
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting && animated) {
+                // Reset animation if needed (when scrolling back up)
+                setTimeout(() => {
+                    statNumbers.forEach(stat => {
+                        stat.classList.remove('animated');
+                        stat.textContent = '0';
+                    });
+                    animated = false;
+                    // Trigger animation again
+                    setTimeout(animateCounters, 300);
+                }, 500);
+            }
+        });
+    }, { threshold: 0.3 });
+    
+    if (statsSection) {
+        observer.observe(statsSection);
+    }
+});
+
+// Optional: Add Font Awesome icons if not already included
+if (!document.querySelector('link[href*="font-awesome"]')) {
+    const link = document.createElement('link');
+    link.rel = 'stylesheet';
+    link.href = 'https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css';
+    document.head.appendChild(link);
+}
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>

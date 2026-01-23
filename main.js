@@ -44,7 +44,7 @@ async function startAiAnalysis() {
     responseBox.style.display = "block";
     responseBox.innerHTML = "Consulting AI Coach... Please wait.";
 
-    var KEY_API = "AIzaSyDUB8TDqvQkFJJbItTUsyxAR4rL0eMBecM"; 
+    var KEY_API = "AIzaSyDfvopKm0vp8EzvHyROPqN2IpSYgrKHdCk"; 
     var api_url = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=" + KEY_API;
     // حساب كتلة الجسم (BMI) تلقائياً
     var bmi = (weight / ((height / 100) * (height / 100))).toFixed(1);
@@ -112,4 +112,5 @@ document.querySelectorAll('.faq-item').forEach(function(item) {
             item.classList.toggle('active');
         };
     }
+
 });
